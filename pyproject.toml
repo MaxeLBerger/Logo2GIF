@@ -1,0 +1,51 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "logo2gif"
+version = "0.1.0"
+description = "Clean a sprite, generate rainbow PNG frames, and export a GIF"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+keywords = ["gif", "animation", "rainbow", "logo", "sprite", "image-processing"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Environment :: Web Environment",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Multimedia :: Graphics :: Graphics Conversion",
+]
+dependencies = [
+  "Pillow>=10.0.0",
+  "numpy>=1.24.0",
+  "rembg[cpu]>=2.0.69",
+  "fastapi>=0.100.0",
+  "uvicorn>=0.22.0",
+  "python-multipart>=0.0.7",
+]
+
+[project.urls]
+Homepage = "https://github.com/MaximilianHaak/Logo2GIF"
+Repository = "https://github.com/MaximilianHaak/Logo2GIF"
+Issues = "https://github.com/MaximilianHaak/Logo2GIF/issues"
+
+[project.scripts]
+logo2gif = "logo2gif.cli:main"
+logo2gif-web = "logo2gif.web:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+logo2gif = ["py.typed"]
