@@ -1,3 +1,17 @@
+> **Archiviert — abgelöst durch [assetkit](https://github.com/MaxeLBerger/assetkit).**
+>
+> Diese Funktion steckt jetzt in `assetkit gif`. Das Repo hier bleibt als Historie
+> stehen und wird nicht mehr gepflegt.
+>
+> ```bash
+> assetkit clean logo.png            # freistellen (war: die SpriteCleaner-Anbindung hier)
+> assetkit gif logo_no_bg.png        # 60 Frames Hue-Rotation -> GIF
+> ```
+>
+> Der Unterschied: `assetkit gif` bringt keine eigene Freistell-Kopie mehr mit, sondern
+> setzt auf `assetkit clean` auf — und weigert sich bei einem Bild, das den Alpha-Preflight
+> nicht besteht, statt ein GIF aus einem nicht freigestellten Logo zu bauen.
+
 # Logo2GIF
 
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
